@@ -4,7 +4,6 @@
 
 ### Hi, I'm Amadeus.
 
-I'm a data engineer at Autodesk in San Francisco. Here are a few side projects, most interesting first.
 
 | Project | What it is | Measured |
 | --- | --- | --- |
